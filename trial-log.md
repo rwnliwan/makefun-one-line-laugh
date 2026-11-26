@@ -25,4 +25,5 @@
 
 | v | commit | bundle (sha256 / size) | check | notes |
 |---|--------|------------------------|-------|-------|
-| v1 | (pending) | (pending) | (pending) | main.ts v1 + README 3 live badges + LICENSE MIT/SPDX + owner.json |
+| v1 | `5044e5089470a788315e1ecfe94449982df703ae` | `b824d4cf36665763ee56e33b1a44833fe069e1bfcae36ddb3ecec6fe25d28ef1` / 175.709 B | 12 passed / 2 failed / 5 skipped (check 26 Nov 09:04 WITA, kit dev level, receipt 09:04:29Z) | main.ts v1 + README 3 live badges + LICENSE MIT/SPDX + owner.json; preflight `node main.ts` → `/output/entry.txt` = 43 chars, exact entry text |
+| v1 check detail | — | — | FAIL `thinking_priced` (0 usage rows — subagent session, coordinator re-bundles with usage row from muse.db) + FAIL `thinking_revised` (main.ts written once, never revised) | reproduces 94,7% (54/57 lines, main.ts 21 authored); all other local checks pass incl. license_osi, entrypoint, snapshot, transcripts_*; repo_* checks are at-submission (public ✓, owner.json committed ✓, created after open ✓, commit pushed ✓) |
